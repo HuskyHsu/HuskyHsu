@@ -27,7 +27,7 @@ CARDS = [
         "subtitle": "Firefly · Garmin GPS Trail",
         "created": "2026-11",
         "stack": "Monkey C · Connect IQ · MapLibre",
-        "status": "In Progress",
+        "status": "Active",
         "grad": ("#f0fdf4", "#fefce8"),
         "icon": "he-kim-koo.svg",
         "mode": "contain",
@@ -107,7 +107,7 @@ CARDS = [
         "stack": "React · Tailwind · PWA",
         "status": "Active",
         "grad": ("#fff0f2", "#f2faee"),
-        "icon": "kanto.png",
+        "icon": "kanto-2.png",
         "mode": "bleed",
     },
     {
