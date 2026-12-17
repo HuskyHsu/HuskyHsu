@@ -48,7 +48,7 @@
   <a href="https://huskyhsu.github.io/he-kim-koo/" target="_blank" rel="noopener noreferrer"><img src="./assets/cards/he-kim-koo.svg" width="400" alt="Hé Kim Koo - Firefly · Garmin GPS Trail"/></a>
 </p>
 <p align="center">
-  <a href="https://huskyhsu.github.io/dot-weaver/" target="_blank" rel="noopener noreferrer"><img src="./assets/cards/dot-weaver.svg" width="400" alt="Dot Weaver - Pixel & Perler Bead Studio"/></a>
+  <a href="https://huskyhsu.github.io/dot-weaver/?s=MwLgtAjALOCsIQBwgE4HMBGBDAFAJllgBoACA4sw0gBgDpYBKAHwGJr2PWAxH37rgIKx2rdj3YgAbAH08AvLIEQI0%2BQCE5eNQICcqjQGEteA9oDs%2BqKeCmhqqGqOOHA4JdN4AImqvb3P718BVS0bDW8bLVdFYEctA1i5GQE1SVsZKBTfTLdXDQEHOVjglOAAUW0NCtLq-XLjMtDqhSyKvAqoatyfRp7tWHt8lwtMhUygA" target="_blank" rel="noopener noreferrer"><img src="./assets/cards/dot-weaver.svg" width="400" alt="Dot Weaver - Pixel & Perler Bead Studio"/></a>
   &nbsp;
   <a href="https://huskyhsu.github.io/somnus/" target="_blank" rel="noopener noreferrer"><img src="./assets/cards/somnus.svg" width="400" alt="Somnus - 4-7-8 Neuro-Acoustic Sleep"/></a>
 </p>
